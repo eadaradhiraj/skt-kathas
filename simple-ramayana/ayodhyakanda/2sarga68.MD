@@ -1,4 +1,4 @@
-### Verse 1
+### 2.68.1
 
 **Sanskrit:**
 
@@ -10,7 +10,7 @@ Hearing such words spoken by Markandeya and the others, the great sage Vashistha
 
 ---
 
-### Verse 2
+### 2.68.2
 
 **Sanskrit:**
 
@@ -22,7 +22,7 @@ Vashistha - "King Dasharatha bestowed the kingdom upon Bharata. He now resides m
 
 ---
 
-### Verse 3
+### 2.68.3
 
 **Sanskrit:**
 
@@ -34,7 +34,7 @@ Vashistha - "To bring those two brave brothers, swift horse-mounted messengers s
 
 ---
 
-### Verse 4
+### 2.68.4
 
 **Sanskrit:**
 
@@ -46,7 +46,7 @@ Thereupon, all said to Vashistha, "Yes, messengers must certainly be dispatched.
 
 ---
 
-### Verse 5
+### 2.68.5
 
 **Sanskrit:**
 
@@ -58,7 +58,7 @@ Vashistha - "O Siddhartha, Vijaya, Jayanta, Ashoka, and Nandana, all of you come
 
 ---
 
-### Verse 6
+### 2.68.6
 
 **Sanskrit:**
 
@@ -70,7 +70,7 @@ Vashistha - "Mounting swift horses, go immediately to the city of Rajagriha. And
 
 ---
 
-### Verse 7
+### 2.68.7
 
 **Sanskrit:**
 
@@ -82,7 +82,7 @@ Vashistha - "'O Prince, the family priest and all the ministers convey their gre
 
 ---
 
-### Verse 8
+### 2.68.8
 
 **Sanskrit:**
 
@@ -94,7 +94,7 @@ Vashistha - "Do not reveal to Bharata the forest exile of Shri Ramachandra nor t
 
 ---
 
-### Verse 9
+### 2.68.9
 
 **Sanskrit:**
 
@@ -106,7 +106,7 @@ Vashistha - "Take silk garments and precious ornaments as presents for the King 
 
 ---
 
-### Verse 10
+### 2.68.10
 
 **Sanskrit:**
 
@@ -118,7 +118,7 @@ The messengers intending to travel to Kekaya took their travel allowances. Then,
 
 ---
 
-### Verse 11
+### 2.68.11
 
 **Sanskrit:**
 
@@ -130,7 +130,7 @@ Completing the remaining preparations for the journey, they received Vashistha's
 
 ---
 
-### Verse 12
+### 2.68.12
 
 **Sanskrit:**
 
@@ -142,7 +142,7 @@ The messengers reached the bank of the Malini River, which flows between the sou
 
 ---
 
-### Verse 13
+### 2.68.13
 
 **Sanskrit:**
 
@@ -154,7 +154,7 @@ They crossed the Ganga at Hastinapura and rode westward. Having arrived in the l
 
 ---
 
-### Verse 14
+### 2.68.14
 
 **Sanskrit:**
 
@@ -166,7 +166,7 @@ Along the way, the messengers beheld lakes adorned with beautiful blossoms and s
 
 ---
 
-### Verse 15
+### 2.68.15
 
 **Sanskrit:**
 
@@ -178,7 +178,7 @@ Next, the messengers reached the bank of the sacred Sharadanda River, adorned wi
 
 ---
 
-### Verse 16
+### 2.68.16
 
 **Sanskrit:**
 
@@ -190,7 +190,7 @@ On the western bank of the Sharadanda stood a divine tree named Satyopayachana, 
 
 ---
 
-### Verse 17
+### 2.68.17
 
 **Sanskrit:**
 
@@ -202,7 +202,7 @@ Passing through the village of Tejobhibhavana, they reached the village of Abhik
 
 ---
 
-### Verse 18
+### 2.68.18
 
 **Sanskrit:**
 
@@ -214,7 +214,7 @@ There, the messengers saw Brahmins learned in the Vedas who performed austeritie
 
 ---
 
-### Verses 19–20
+### 2.68.19–20
 
 **Sanskrit:**
 
@@ -226,7 +226,7 @@ After beholding the footprint of Lord Vishnu on the mountain peak, they approach
 
 ---
 
-### Verse 21
+### 2.68.21
 
 **Sanskrit:**
 
@@ -238,7 +238,7 @@ The horses of the messengers grew weary from the journey. Though the route was l
 
 ---
 
-### Verse 22
+### 2.68.22
 
 **Sanskrit:**
 
